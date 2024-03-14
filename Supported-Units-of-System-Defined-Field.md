@@ -1,0 +1,269 @@
+The field type `System-defined` allows the addition of values with associated units. These units are typically aligned with established standards in the research field but should also adhere to common conventions and definitions. Depending on the unit chosen, various conversions may be available.
+
+<details><summary>🍎I cannot find the specific units I need, what should I do?</summary>
+If you cannot find the specific units you require, please add them to this post and provide the information as follows:
+
+- Application Field:
+- The unit you are seeking:
+- Description of how you intend to use it in your application:
+
+</details>
+
+# List
+
+- [Acceleration](#accelration)
+- [Agitation](#agitation)
+- [Amount enzyme as μmol/min](#amount-enzyme-as-μmolmin)
+- [Amount of substance](#amount-of-substance)
+- [Chem. concentration (Molarity)](#chem-concentration-molarity)
+- [Chem. distances](#chem-distances)
+- [Concentration](#concentration)
+- [Conductivity](#conductivity)
+- [Current](#current)
+- [Degree](#degree)
+- [Density](#density)
+- [Duration](#duration)
+- [Elastic modulus](#elastic-modulus)
+- [Electric Charge in C](#electric-charge-in-c)
+- [Electric field](#electric-field)
+- [Energy](#energy)
+- [Enzyme activity](#enzyme-activity)
+- [Faraday](#faraday)
+- [Flow rate](#flow-rate)
+- [Frequency](#frequency)
+- [Heating rate](#heating-rate)
+- [Length](#length)
+- [Magnetic flux density/inductivity](#magnetic-flux-densityinductivity)
+- [Mass](#mass)
+- [Mass of molecule](#mass-of-molecule)
+- [Molecular weight](#molecular-weight)
+- [Percentage](#percentage)
+- [Pressure](#pressure)
+- [Reaction rate](#reaction-rate)
+- [Specific Volume](#specific-volume)
+- [Speed](#speed)
+- [Subatomic length](#subatomic-length)
+- [Surface](#surface)
+- [Temperature](#temperature)
+- [Turnover number](#turnover-number)
+- [(Dynamic) Viscosity](#dynamic-viscosity)
+- [(Kinematic) Viscosity](#kinematic-viscosity)
+- [Voltage](#voltage)
+- [Volumes](#volumes)
+
+
+# Details
+
+## Acceleration
+
+- mm/s²
+
+## Agitation
+
+- rpm
+
+## Amount enzyme as μmol/min
+
+- U
+- mU
+- kat
+- mkat
+- µkat
+- nkat
+
+## Amount of substance
+
+- mol (M)
+- mmol (mM)
+- µmol (µM)
+- nmol (nM)
+- pmol (pM)
+
+## Chem. concentration (Molarity)
+
+- mol/L (M/L)
+- mmol/L (mM/L)
+- µmol/L (µM/L)
+- nmol/L (nM/L)
+- pmol/L (pM/L)
+
+## Chem. distances
+
+- Å
+
+## Concentration
+
+- ng/L
+- mg/L
+- g/L
+
+## Conductivity
+
+- S/m
+
+## Current
+
+- A
+- mA
+- µA
+- nA
+
+## Degree
+
+- °
+
+## Density
+
+- g/cm<sup>3</sup>
+- kg/l
+
+## Duration
+
+- d
+- h
+- m
+- s
+
+## Elastic modulus
+
+- MPa
+- kPa
+- Pa
+
+## Electric Charge in C
+
+- C
+
+## Electric field
+
+- V/m
+
+## Energy
+
+- eV
+- keV
+- J
+- kJ
+
+## Enzyme activity
+
+- U/L
+- U/mL
+
+## Faraday
+
+- C/m
+
+## Flow rate
+
+- µl/min
+- ml/min
+- l/m
+
+## Frequency
+
+- MHz
+- Hz
+- kHz
+
+## Heating rate
+
+- K/min
+
+## Length
+
+- mm
+- cm
+- m
+
+## Magnetic flux density/inductivity
+
+- T
+
+## Mass
+
+- g
+- mg
+- µg
+
+## Mass of molecule
+
+- D
+- kD
+
+## Molecular weight
+
+- g/mol
+
+## Percentage
+
+- %
+
+## Pressure
+
+- atm
+- Pa
+- Torr
+
+## Reaction rate
+
+- mol/Lmin
+- mol/Ls
+
+## Specific Volume
+
+- cm<sup>3</sup>/g
+
+## Speed
+
+- cm/s
+- mm/s
+- µm/min
+- nm/min
+- cm/h
+- mm/h
+
+## Subatomic length
+
+- µm
+- nm
+- pm
+
+## Surface
+
+- A<sup>2</sup>
+- µm<sup>2</sup>
+- mm<sup>2</sup>
+- cm<sup>2</sup>
+
+## Temperature
+
+- °C
+- °F
+- K
+
+## Turnover number
+
+- 1/s
+- 1/m
+
+## (Dynamic) Viscosity
+
+- Pas
+- mPas
+
+## (Kinematic) Viscosity
+
+- m<sup>2</sup>/s
+
+## Voltage
+
+- mV
+- V
+
+## Volumes
+
+- l
+- ml
+- µl
+- nl
