@@ -1,1 +1,1 @@
-Welcome to the labimotion wiki!
+Welcome to the LabIMotion wiki!
