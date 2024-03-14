@@ -4,7 +4,7 @@ The field type `System-defined` allows the addition of values with associated un
 <details>
 <summary>#### 🍎I cannot find the specific units I need, what should I do?</summary>
 
-If you cannot find the specific units you require, please create a post on our [Discussions](https://github.com/LabIMotion/labimotion/discussions) and provide the information as follows:
+If you cannot find the specific units you require, please add them to [this discussion](https://github.com/LabIMotion/labimotion/discussions/13) and provide the information as follows:
 
 - Application Field:
 - The unit you are seeking:
