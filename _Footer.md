@@ -1,2 +1,2 @@
 **LabIMotion** <br/>
-[Template Hub](https://www.chemotion-repository.net/home/genericHub) | [Documentation](https://www.chemotion.net/docs/labimotion) | [Contact Us](mailto:chemotion-labimotion@lists.kit.edu)
+[Preview](http://193.196.38.92/home) | [Template Hub](https://www.chemotion-repository.net/home/genericHub) | [Documentation](https://www.chemotion.net/docs/labimotion) | [Contact Us](mailto:chemotion-labimotion@lists.kit.edu)
