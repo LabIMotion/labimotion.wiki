@@ -153,9 +153,9 @@ If you cannot find the specific units you require, please add them to [this disc
 - U/L
 - U/mL
 
-## Faraday
+## Faraday (Fd)
 
-- C/mol
+- Fd
 
 ## Flow rate
 
