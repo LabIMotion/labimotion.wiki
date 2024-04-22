@@ -28,6 +28,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Duration](#duration)
 - [Elastic modulus](#elastic-modulus)
 - [Electric Charge in C](#electric-charge-in-c)
+- [Electric Charge per mol](#electric-charge-per-mol)
 - [Electric field](#electric-field)
 - [Energy](#energy)
 - [Enzyme activity](#enzyme-activity)
@@ -136,6 +137,10 @@ If you cannot find the specific units you require, please add them to [this disc
 ## Electric Charge in C
 
 - C
+
+## Electric Charge per mol
+
+- C/mol
 
 ## Electric field
 
