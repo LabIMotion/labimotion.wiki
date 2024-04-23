@@ -32,7 +32,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Electric field](#electric-field)
 - [Energy](#energy)
 - [Enzyme activity](#enzyme-activity)
-- [Faraday](#faraday)
+- [Faraday (Fd)](#faraday-fd)
 - [Flow rate](#flow-rate)
 - [Frequency](#frequency)
 - [Heating rate](#heating-rate)
