@@ -1,3 +1,19 @@
+# 2024.04.26 LabIMotion 1.3.0 is here! 🎉
+
+The open source LabIMotion project just released LabIMotion 1.3.0 with features and bug fixes. 
+
+## Highlights from LabIMotion 1.3.0
+
+To celebrate this most recent release, here are the key features introduced in this release:
+
+* Export/Import Collection function
+* Restriction Setting
+* Generic Element Split Function
+* Generic Element Reporting Function
+* System Units and Customize Default Unit for Field
+
+For more detailed information, please refer to the release notes for [1.3.0](https://github.com/LabIMotion/labimotion/releases/tag/v1.3.0). Stay up-to-date with the latest developments by subscribing to our [mailing list](https://www.lists.kit.edu/sympa/subscribe/labimotion-users) to receive the latest updates.
+
 # 2024.04.16 Important Notice: Change in Test Instance
  
 We would like to inform you that we have established a new test instance to replace the current one. This decision was made to mitigate potential impacts caused by the unavailability of the cloud service utilized by the current instance.
