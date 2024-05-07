@@ -1,8 +1,7 @@
 The field type `System-defined` allows the addition of values with associated units. These units are typically aligned with established standards in the research field but should also adhere to common conventions and definitions. Depending on the unit chosen, various conversions may be available.
 
 
-<details>
-<summary>#### 🍎I cannot find the specific units I need, what should I do?</summary>
+### #### 🍎I cannot find the specific units I need, what should I do?
 
 If you cannot find the specific units you require, please add them to [this discussion](https://github.com/LabIMotion/labimotion/discussions/13) and provide the information as follows:
 
