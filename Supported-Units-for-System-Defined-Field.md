@@ -76,6 +76,8 @@ If you cannot find the specific units you require, please add them to [this disc
 
 ## Amount of substance
 
+(available from LabIMotion 1.3.0)
+
 - mol (M)
 - mmol (mM)
 - µmol (µM)
@@ -83,6 +85,8 @@ If you cannot find the specific units you require, please add them to [this disc
 - pmol (pM)
 
 ## Chem. concentration (Molarity)
+
+(available from LabIMotion 1.3.0)
 
 - mol/L (M/L)
 - mmol/L (mM/L)
