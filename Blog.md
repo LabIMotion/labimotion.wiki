@@ -1,4 +1,4 @@
-# 🎉 Preview Start! Join the Chemotion LabIMotion 1.4.0 Preview! 🎉
+# 🎉 2024.06.04 Preview Start! Join the Chemotion LabIMotion 1.4.0 Preview!
 
 Dear Chemotion LabIMotion users,
 
@@ -30,7 +30,7 @@ Thank you!
 Best regards,
 LabIMotion
 
-# 2024.04.26 LabIMotion 1.3.0 is here! 🥁🥁🥁
+# 2024.04.26 LabIMotion 1.3.0 is here! 🥁
 
 The open source LabIMotion project just released LabIMotion 1.3.0 with features and bug fixes. 
 
