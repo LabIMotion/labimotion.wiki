@@ -6,15 +6,15 @@ We are thrilled to announce the upcoming release of Chemotion LabIMotion version
 
 ### What's New in v1.4.0:
 
+* 🖼️ **Preview Image Function for the "Upload" Field Type:** Get an image preview as soon as you upload a file. You can zoom in/out by adjusting the percentage, and open the original file with a single click.
+
 * 🏷️ **Labeling Feature:** Enhance your organization and categorization with custom labels. This feature improves searchability and overall management within the system.
 
 * ➡️ **Drag Reactions to Elements:** Experience a more interactive and intuitive interface by dragging and dropping reactions onto elements. The Export/Import Collection and Reporting functions will now include reaction data as well.
 
-* 🖌️ **Custom flow:** Enables users to record their steps/work and visualize them as a flow diagram. 
-
-* 🖼️ **Preview Image Function for the "Upload" Field Type:** Get an image preview as soon as you upload a file. You can zoom in/out by adjusting the percentage, and open the original file with a single click.
-
 * 🔄 **Change Layer or Field Order via Drag-and-Drop:** Enjoy greater flexibility in managing your data by simply dragging and dropping layers or fields into your desired order.
+
+* 🖌️ **Custom flow:** Enables users to record their steps/work and visualize them as a flow diagram. 
 
 All details and videos are available at [here](https://github.com/LabIMotion/labimotion/discussions/29). 
 
