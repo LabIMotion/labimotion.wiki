@@ -29,6 +29,10 @@ We appreciate your participation and look forward to your feedback.
 
 Thank you!
 
+### Subscribe to Us!
+
+Get the latest development updates by subscribing at: https://www.lists.kit.edu/sympa/subscribe/labimotion-users
+
 Best regards,
 LabIMotion
 
