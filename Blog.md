@@ -14,7 +14,7 @@ We are thrilled to announce the upcoming release of Chemotion LabIMotion version
 
 * 🔄 **Change Layer or Field Order via Drag-and-Drop:** Enjoy greater flexibility in managing your data by simply dragging and dropping layers or fields into your desired order.
 
-* 🖌️ **Custom flow:** Enables users to record their steps/work and visualize them as a flow diagram. 
+* 🖌️ **Custom Flow:** Enables users to record their steps/work and visualize them as a flow diagram. 
 
 All details and videos are available at [here](https://github.com/LabIMotion/labimotion/discussions/29). 
 
