@@ -160,8 +160,8 @@ If you cannot find the specific units you require, please add them to [this disc
 
 - U/L
 - U/mL
-- U/g
-- U/mg
+- U/g * available from LabIMotion 1.5.0
+- U/mg * available from LabIMotion 1.5.0
 
 ## Faraday (Fd)
 
