@@ -1,3 +1,19 @@
+# 🎉 2024.10.03 Chemotion LabIMotion 1.5.0 Preview!
+
+Dear Chemotion LabIMotion users,
+
+We're excited to share the upcoming features we've prepared. Please feel free to explore these enhancements in our [test instance](https://labimotion-stage.ibcs.kit.edu/home) and share your thoughts and observations in our discussion thread.
+
+### What's New in v1.5.0:
+
+* 🔤 **Vocabulary**
+
+* :bricks: **Generic Layer**
+
+* ✍️ **UI Foundation**
+
+All details and videos are available at [here](https://github.com/LabIMotion/labimotion/discussions/37).
+
 # 🎉 2024.06.04 Preview Start! Join the Chemotion LabIMotion 1.4.0 Preview!
 
 Dear Chemotion LabIMotion users,
