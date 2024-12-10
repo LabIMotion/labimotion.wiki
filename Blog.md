@@ -1,3 +1,11 @@
+# Welcome to the New Home of the LabIMotion Blog!
+
+Hello! We have a new home for the LabIMotion Blog!
+
+You can now find us at [LabIMotion Blog](https://labimotion.github.io/).
+
+Thank you for your continued support, and we look forward to seeing you at our new home!
+
 # 🎉 2024.10.03 Chemotion LabIMotion 1.5.0 Preview!
 
 Dear Chemotion LabIMotion users,
