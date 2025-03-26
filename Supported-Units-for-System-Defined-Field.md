@@ -27,6 +27,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Dimensionless Concentration](#dimensionless-concentration)
 - [Duration](#duration)
 - [Elastic modulus](#elastic-modulus)
+- [Electrical Capacity](#electrical-capacity)
 - [Electric Charge in C](#electric-charge-in-c)
 - [Electric Charge per mol](#electric-charge-per-mol)
 - [Electric field](#electric-field)
@@ -146,6 +147,13 @@ If you cannot find the specific units you require, please add them to [this disc
 - MPa
 - kPa
 - Pa
+
+## Electrical Capacity
+
+- mAh
+- Ah
+- As
+- C
 
 ## Electric Charge in C
 
