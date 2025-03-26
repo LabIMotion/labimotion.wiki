@@ -46,6 +46,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Percentage](#percentage)
 - [Pressure](#pressure)
 - [Reaction rate](#reaction-rate)
+- [Scan Rate](#scan-rate)
 - [Specific Electrical Capacity](#specific-electrical-capacity)
 - [Specific Surface Area](#specific-surface-area)
 - [Specific Volume](#specific-volume)
@@ -252,6 +253,13 @@ If you cannot find the specific units you require, please add them to [this disc
 
 - mol/Lmin
 - mol/Ls
+
+## Scan rate
+
+(available from LabIMotion 2.0.0)
+
+- mV s-1
+- V s-1
 
 ## Specific Electrical Capacity
 
