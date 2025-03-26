@@ -24,6 +24,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Current](#current)
 - [Degree](#degree)
 - [Density](#density)
+- [Dimensionless Concentration](#dimensionless-concentration)
 - [Duration](#duration)
 - [Elastic modulus](#elastic-modulus)
 - [Electric Charge in C](#electric-charge-in-c)
@@ -124,6 +125,13 @@ If you cannot find the specific units you require, please add them to [this disc
 
 - g/cm<sup>3</sup>
 - kg/l
+
+## Dimensionless Concentration
+
+(available from LabIMotion 2.0.0)
+
+- ppm
+- ppb
 
 ## Duration
 
@@ -226,7 +234,9 @@ If you cannot find the specific units you require, please add them to [this disc
 
 ## Specific Surface Area 
 
-- m2/g (available from LabIMotion 1.5.0)
+(available from LabIMotion 2.0.0)
+
+- m2/g
 
 ## Specific Volume
 
