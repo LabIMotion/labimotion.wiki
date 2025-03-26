@@ -21,6 +21,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Chem. distances](#chem-distances)
 - [Concentration](#concentration)
 - [Conductivity](#conductivity)
+- [C-Rate](#c-rate)
 - [Current](#current)
 - [Degree](#degree)
 - [Density](#density)
@@ -121,6 +122,12 @@ If you cannot find the specific units you require, please add them to [this disc
 - mA
 - µA
 - nA
+
+## C-Rate
+
+(available from LabIMotion 2.0.0)
+
+- 1/h
 
 ## Degree
 
