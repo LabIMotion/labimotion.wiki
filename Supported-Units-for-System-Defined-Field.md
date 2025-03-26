@@ -150,6 +150,8 @@ If you cannot find the specific units you require, please add them to [this disc
 
 ## Electrical Capacity
 
+(available from LabIMotion 2.0.0)
+
 - mAh
 - Ah
 - As
