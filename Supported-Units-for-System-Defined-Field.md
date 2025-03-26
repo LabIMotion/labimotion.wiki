@@ -224,9 +224,9 @@ If you cannot find the specific units you require, please add them to [this disc
 - mol/Lmin
 - mol/Ls
 
-## Specific Surface Area (available from LabIMotion 1.5.0)
+## Specific Surface Area 
 
-- m2/g
+- m2/g (available from LabIMotion 1.5.0)
 
 ## Specific Volume
 
