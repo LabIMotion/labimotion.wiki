@@ -27,10 +27,11 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Dimensionless Concentration](#dimensionless-concentration)
 - [Duration](#duration)
 - [Elastic modulus](#elastic-modulus)
-- [Electrical Capacity](#electrical-capacity)
 - [Electric Charge in C](#electric-charge-in-c)
 - [Electric Charge per mol](#electric-charge-per-mol)
 - [Electric field](#electric-field)
+- [Electrical Capacity](#electrical-capacity)
+- [Electrical Potential](#electrical-potential)
 - [Energy](#energy)
 - [Enzyme activity](#enzyme-activity)
 - [Faraday (Fd)](#faraday-fd)
@@ -148,15 +149,6 @@ If you cannot find the specific units you require, please add them to [this disc
 - kPa
 - Pa
 
-## Electrical Capacity
-
-(available from LabIMotion 2.0.0)
-
-- mAh
-- Ah
-- As
-- C
-
 ## Electric Charge in C
 
 - C
@@ -168,6 +160,24 @@ If you cannot find the specific units you require, please add them to [this disc
 ## Electric field
 
 - V/m
+
+## Electrical Capacity
+
+(available from LabIMotion 2.0.0)
+
+- mAh
+- Ah
+- As
+- C
+
+## Electrical Capacity
+
+(available from LabIMotion 2.0.0)
+
+- V vs. CE
+- V vs. RE
+- mV vs. CE
+- mV vs. RE
 
 ## Energy
 
