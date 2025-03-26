@@ -269,7 +269,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - mA/g
 - A/g
 - mA/cm2
-- A/cm
+- A/cm2
 
 ## Specific Electrical Capacity
 
