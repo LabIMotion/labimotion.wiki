@@ -44,6 +44,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Percentage](#percentage)
 - [Pressure](#pressure)
 - [Reaction rate](#reaction-rate)
+- [Specific Electrical Capacity](#specific-electrical-capacity)
 - [Specific Surface Area](#specific-surface-area)
 - [Specific Volume](#specific-volume)
 - [Speed](#speed)
@@ -231,6 +232,13 @@ If you cannot find the specific units you require, please add them to [this disc
 
 - mol/Lmin
 - mol/Ls
+
+## Specific Electrical Capacity
+
+(available from LabIMotion 2.0.0)
+
+- mAh/g
+- Ah/g
 
 ## Specific Surface Area 
 
