@@ -258,8 +258,8 @@ If you cannot find the specific units you require, please add them to [this disc
 
 (available from LabIMotion 2.0.0)
 
-- mV s-1
-- V s-1
+- mV/s
+- V/s
 
 ## Specific Electrical Capacity
 
