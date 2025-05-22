@@ -257,6 +257,8 @@ If you cannot find the specific units you require, please add them to [this disc
 - atm
 - Pa
 - Torr
+- bar (available from LabIMotion 2.1.0)
+- mbar (available from LabIMotion 2.1.0)
 
 ## Power
 
