@@ -180,14 +180,14 @@ If you cannot find the specific units you require, please add them to [this disc
 - As
 - C
 
-## Electrical Capacity
+## Electrical Potential
 
 (available from LabIMotion 2.0.0)
 
-- V vs. CE
 - V vs. RE
-- mV vs. CE
 - mV vs. RE
+- mV vs. CE
+- V vs. CE
 
 ## Energy
 
