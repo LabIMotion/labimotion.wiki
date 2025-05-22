@@ -46,6 +46,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Molecular weight](#molecular-weight)
 - [Percentage](#percentage)
 - [Pressure](#pressure)
+- [Power](#power)
 - [Reaction rate](#reaction-rate)
 - [Scan Rate](#scan-rate)
 - [Specific Current](#specific-current)
@@ -256,6 +257,12 @@ If you cannot find the specific units you require, please add them to [this disc
 - atm
 - Pa
 - Torr
+
+## Power
+
+(available from LabIMotion 2.1.0)
+
+- W
 
 ## Reaction rate
 
