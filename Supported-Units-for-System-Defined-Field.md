@@ -256,6 +256,8 @@ If you cannot find the specific units you require, please add them to [this disc
 
 - atm
 - Pa
+- kPa (available from LabIMotion 2.1.0)
+- hPa (available from LabIMotion 2.1.0)
 - Torr
 - bar (available from LabIMotion 2.1.0)
 - mbar (available from LabIMotion 2.1.0)
@@ -351,9 +353,17 @@ If you cannot find the specific units you require, please add them to [this disc
 - mV
 - V
 
-## Volumes
+## Volumes (Litre-based)
 
 - l
 - ml
 - µl
 - nl
+
+## Volumes (Metric-based)
+
+(available from LabIMotion 2.1.0)
+
+- cm³
+- mm³
+- m³
