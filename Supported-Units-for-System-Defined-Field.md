@@ -45,6 +45,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Magnetic flux density/inductivity](#magnetic-flux-densityinductivity)
 - [Mass](#mass)
 - [Mass of molecule](#mass-of-molecule)
+- [Molar Entropy](#molar_entropy)
 - [Molecular weight](#molecular-weight)
 - [Percentage](#percentage)
 - [Pressure](#pressure)
@@ -262,6 +263,12 @@ If you cannot find the specific units you require, please add them to [this disc
 
 - D
 - kD
+
+## Molar Entropy
+
+(available from LabIMotion 2.3.0)
+
+- J/(mol*K)
 
 ## Molecular weight
 
