@@ -227,6 +227,8 @@ If you cannot find the specific units you require, please add them to [this disc
 
 ## Free Energy/enthalpy
 
+(available from LabIMotion 2.3.0)
+
 - kJ/mol 
 
 ## Frequency
