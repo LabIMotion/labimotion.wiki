@@ -221,9 +221,10 @@ If you cannot find the specific units you require, please add them to [this disc
 
 ## Flow rate
 
-- µl/min
-- ml/min
-- l/m
+- L/min
+- mL/min
+- µL/min
+- mL/h (available from LabIMotion 2.3.0)
 
 ## Free Energy/enthalpy
 
