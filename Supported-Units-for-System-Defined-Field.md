@@ -38,6 +38,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Enzyme activity](#enzyme-activity)
 - [Faraday (Fd)](#faraday-fd)
 - [Flow rate](#flow-rate)
+- [Free Energy](#free_energy)
 - [Frequency](#frequency)
 - [Heating rate](#heating-rate)
 - [Length](#length)
@@ -223,6 +224,10 @@ If you cannot find the specific units you require, please add them to [this disc
 - µl/min
 - ml/min
 - l/m
+
+## Free Energy/enthalpy
+
+- kJ/mol 
 
 ## Frequency
 
