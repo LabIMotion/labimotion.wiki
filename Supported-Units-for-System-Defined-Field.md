@@ -51,6 +51,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Pressure](#pressure)
 - [Process rate](#process_rate)
 - [Power](#power)
+- [Rate constant](#rate_constant)
 - [Reaction rate](#reaction-rate)
 - [Scan Rate](#scan-rate)
 - [Specific Current](#specific-current)
@@ -302,6 +303,12 @@ If you cannot find the specific units you require, please add them to [this disc
 (available from LabIMotion 2.1.0)
 
 - W
+
+## Rate constant
+
+(available from LabIMotion 2.3.0)
+
+- 1/(M*s)
 
 ## Reaction rate
 
