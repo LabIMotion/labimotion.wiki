@@ -22,6 +22,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Concentration](#concentration)
 - [Conductivity](#conductivity)
 - [C-Rate](#c-rate)
+- [Currency](#currency)
 - [Current](#current)
 - [Degree](#degree)
 - [Density](#density)
@@ -116,6 +117,16 @@ If you cannot find the specific units you require, please add them to [this disc
 ## Conductivity
 
 - S/m
+
+## Currency
+
+(available from LabIMotion 2.3.0)
+
+- EUR
+- CHF
+- GBP
+- USD
+- JPY
 
 ## Current
 
