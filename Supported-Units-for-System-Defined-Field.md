@@ -49,6 +49,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Molecular weight](#molecular-weight)
 - [Percentage](#percentage)
 - [Pressure](#pressure)
+- [Process rate](#process_rate)
 - [Power](#power)
 - [Reaction rate](#reaction-rate)
 - [Scan Rate](#scan-rate)
@@ -287,6 +288,14 @@ If you cannot find the specific units you require, please add them to [this disc
 - Torr
 - bar (available from LabIMotion 2.1.0)
 - mbar (available from LabIMotion 2.1.0)
+
+## Process rate
+
+(available from LabIMotion 2.3.0)
+
+- 1/s
+- 1/min
+- 1/h
 
 ## Power
 
