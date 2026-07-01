@@ -17,6 +17,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Agitation](#agitation)
 - [Amount enzyme as μmol/min](#amount-enzyme-as-μmolmin)
 - [Amount of substance](#amount-of-substance)
+- [Areal density](#areal-density)
 - [Chem. concentration (Molarity)](#chem-concentration-molarity)
 - [Chem. distances](#chem-distances)
 - [Concentration](#concentration)
@@ -44,7 +45,10 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Length](#length)
 - [Magnetic flux density/inductivity](#magnetic-flux-densityinductivity)
 - [Mass](#mass)
+- [Mass fraction](#mass-fraction)
+- [Mass loading](#mass-loading)
 - [Mass of molecule](#mass-of-molecule)
+- [Molar Conductivity](#molar-conductivity)
 - [Molar Entropy](#molar_entropy)
 - [Molecular weight](#molecular-weight)
 - [Percentage](#percentage)
@@ -62,10 +66,13 @@ If you cannot find the specific units you require, please add them to [this disc
 - [Subatomic length](#subatomic-length)
 - [Surface](#surface)
 - [Temperature](#temperature)
+- [Tensile force](#tensile-force)
+- [Tensile stress](#tensile-stress)
 - [Turnover number](#turnover-number)
 - [(Dynamic) Viscosity](#dynamic-viscosity)
 - [(Kinematic) Viscosity](#kinematic-viscosity)
 - [Voltage](#voltage)
+- [Volume fraction](#volume-fraction)
 - [Volumes](#volumes)
 
 
@@ -98,6 +105,14 @@ If you cannot find the specific units you require, please add them to [this disc
 - nmol (nM)
 - pmol (pM)
 
+## Areal density
+
+(planned for next release)
+
+- kg/m2
+- t/m2
+- kg/cm2
+
 ## Chem. concentration (Molarity)
 
 (available from LabIMotion 1.3.0)
@@ -121,6 +136,7 @@ If you cannot find the specific units you require, please add them to [this disc
 ## Conductivity
 
 - S/m
+- mS/cm (planned for next release)
 
 ## Currency
 
@@ -244,6 +260,7 @@ If you cannot find the specific units you require, please add them to [this disc
 ## Heating rate
 
 - K/min
+- °C/min, °C/s, °C/h, K/s, K/h (planned for next release)
 
 ## Length
 
@@ -261,10 +278,29 @@ If you cannot find the specific units you require, please add them to [this disc
 - mg
 - µg
 
+## Mass fraction
+
+(planned for next release)
+
+- wt.%
+
+## Mass loading
+
+(planned for next release)
+
+- g/cm2
+- mg/cm2
+
 ## Mass of molecule
 
 - D
 - kD
+
+## Molar Conductivity
+
+(planned for next release)
+
+- S cm2/mol
 
 ## Molar Entropy
 
@@ -376,6 +412,21 @@ If you cannot find the specific units you require, please add them to [this disc
 - °F
 - K
 
+## Tensile force
+
+(planned for next release)
+
+- N
+- kN
+- mN
+
+## Tensile stress
+
+(planned for next release)
+
+- N/cm2
+- N/mm2
+
 ## Turnover number
 
 - 1/s
@@ -394,6 +445,12 @@ If you cannot find the specific units you require, please add them to [this disc
 
 - mV
 - V
+
+## Volume fraction
+
+(planned for next release)
+
+- vol.%
 
 ## Volumes (Litre-based)
 
