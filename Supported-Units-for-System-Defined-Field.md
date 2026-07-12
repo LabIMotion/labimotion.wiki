@@ -226,6 +226,7 @@ If you cannot find the specific units you require, please add them to [this disc
 - keV
 - J
 - kJ
+- kWh (planned for next release)
 
 ## Enzyme activity
 
