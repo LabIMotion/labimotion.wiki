@@ -15,6 +15,8 @@ If you cannot find the specific units you require, please add them to [this disc
 
 Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUDT has an exact match: the same unit with the same conversion factor. "No exact QUDT unit" means QUDT 3.5.2 has no such unit; the entry is not mapped to a near match. Where a label on this page can be read two ways, the IRI follows the unit LabIMotion stores, and a note under the heading says so.
 
+Each section also names its QUDT quantity kind: what the field measures. Units alone cannot always say this; for example, `unit:PERCENT` serves Percentage, Mass fraction and Volume fraction. The quantity kind follows the meaning of the field, even where QUDT does not link every unit to it. Sections without a quantity kind have no fitting kind in QUDT 3.5.2.
+
 # List
 
 - [Acceleration](#accelration)
@@ -84,13 +86,19 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Acceleration
 
+Quantity kind: [`quantitykind:Acceleration`](http://qudt.org/vocab/quantitykind/Acceleration)
+
 - mm/s² — [`unit:MilliM-PER-SEC2`](http://qudt.org/vocab/unit/MilliM-PER-SEC2)
 
 ## Agitation
 
+Quantity kind: [`quantitykind:RotationalFrequency`](http://qudt.org/vocab/quantitykind/RotationalFrequency)
+
 - rpm — [`unit:REV-PER-MIN`](http://qudt.org/vocab/unit/REV-PER-MIN)
 
 ## Amount enzyme as μmol/min
+
+Quantity kind: [`quantitykind:CatalyticActivity`](http://qudt.org/vocab/quantitykind/CatalyticActivity)
 
 - U — [`unit:ENZ`](http://qudt.org/vocab/unit/ENZ)
 - mU — no exact QUDT unit
@@ -100,6 +108,8 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 - nkat — [`unit:NanoKAT`](http://qudt.org/vocab/unit/NanoKAT)
 
 ## Amount of substance
+
+Quantity kind: [`quantitykind:AmountOfSubstance`](http://qudt.org/vocab/quantitykind/AmountOfSubstance)
 
 > QUDT note: the IRIs follow the stored unit (mol). In standard usage M means mol/L (molar), not mol.
 
@@ -113,6 +123,8 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Areal density
 
+Quantity kind: [`quantitykind:MassPerArea`](http://qudt.org/vocab/quantitykind/MassPerArea)
+
 (planned for next release)
 
 - kg/m2 — [`unit:KiloGM-PER-M2`](http://qudt.org/vocab/unit/KiloGM-PER-M2)
@@ -120,6 +132,8 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 - kg/cm2 — [`unit:KiloGM-PER-CentiM2`](http://qudt.org/vocab/unit/KiloGM-PER-CentiM2)
 
 ## Chem. concentration (Molarity)
+
+Quantity kind: [`quantitykind:AmountOfSubstanceConcentration`](http://qudt.org/vocab/quantitykind/AmountOfSubstanceConcentration)
 
 > QUDT note: the IRIs follow the stored unit (mol/L). Read the labels in parentheses as mol/L, not M/L.
 
@@ -133,9 +147,13 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Chem. distances
 
+Quantity kind: [`quantitykind:Length`](http://qudt.org/vocab/quantitykind/Length)
+
 - Å — [`unit:ANGSTROM`](http://qudt.org/vocab/unit/ANGSTROM)
 
 ## Concentration
+
+Quantity kind: [`quantitykind:MassConcentration`](http://qudt.org/vocab/quantitykind/MassConcentration)
 
 - ng/L — [`unit:NanoGM-PER-L`](http://qudt.org/vocab/unit/NanoGM-PER-L)
 - mg/L — [`unit:MilliGM-PER-L`](http://qudt.org/vocab/unit/MilliGM-PER-L)
@@ -143,10 +161,14 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Conductivity
 
+Quantity kind: [`quantitykind:ElectricConductivity`](http://qudt.org/vocab/quantitykind/ElectricConductivity)
+
 - S/m — [`unit:S-PER-M`](http://qudt.org/vocab/unit/S-PER-M)
 - mS/cm (planned for next release) — [`unit:MilliS-PER-CentiM`](http://qudt.org/vocab/unit/MilliS-PER-CentiM)
 
 ## Currency
+
+Quantity kind: [`quantitykind:Currency`](http://qudt.org/vocab/quantitykind/Currency)
 
 (available from LabIMotion 2.3.0)
 
@@ -157,6 +179,8 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 - JPY — [`unit:CCY_JPY`](http://qudt.org/vocab/unit/CCY_JPY)
 
 ## Current
+
+Quantity kind: [`quantitykind:ElectricCurrent`](http://qudt.org/vocab/quantitykind/ElectricCurrent)
 
 - A — [`unit:A`](http://qudt.org/vocab/unit/A)
 - mA — [`unit:MilliA`](http://qudt.org/vocab/unit/MilliA)
@@ -171,14 +195,20 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Degree
 
+Quantity kind: [`quantitykind:PlaneAngle`](http://qudt.org/vocab/quantitykind/PlaneAngle)
+
 - ° — [`unit:DEG`](http://qudt.org/vocab/unit/DEG)
 
 ## Density
+
+Quantity kind: [`quantitykind:Density`](http://qudt.org/vocab/quantitykind/Density)
 
 - g/cm<sup>3</sup> — [`unit:GM-PER-CentiM3`](http://qudt.org/vocab/unit/GM-PER-CentiM3)
 - kg/l — [`unit:KiloGM-PER-L`](http://qudt.org/vocab/unit/KiloGM-PER-L)
 
 ## Dimensionless Concentration
+
+Quantity kind: [`quantitykind:DimensionlessRatio`](http://qudt.org/vocab/quantitykind/DimensionlessRatio)
 
 (available from LabIMotion 2.0.0)
 
@@ -186,6 +216,8 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 - ppb — [`unit:PPB`](http://qudt.org/vocab/unit/PPB)
 
 ## Duration
+
+Quantity kind: [`quantitykind:Time`](http://qudt.org/vocab/quantitykind/Time)
 
 > QUDT note: m here means minute (`unit:MIN`), not metre.
 
@@ -196,23 +228,33 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Elastic modulus
 
+Quantity kind: [`quantitykind:ModulusOfElasticity`](http://qudt.org/vocab/quantitykind/ModulusOfElasticity)
+
 - MPa — [`unit:MegaPA`](http://qudt.org/vocab/unit/MegaPA)
 - kPa — [`unit:KiloPA`](http://qudt.org/vocab/unit/KiloPA)
 - Pa — [`unit:PA`](http://qudt.org/vocab/unit/PA)
 
 ## Electric Charge in C
 
+Quantity kind: [`quantitykind:ElectricCharge`](http://qudt.org/vocab/quantitykind/ElectricCharge)
+
 - C — [`unit:C`](http://qudt.org/vocab/unit/C)
 
 ## Electric Charge per mol
+
+Quantity kind: [`quantitykind:ElectricChargePerAmountOfSubstance`](http://qudt.org/vocab/quantitykind/ElectricChargePerAmountOfSubstance)
 
 - C/mol — [`unit:C-PER-MOL`](http://qudt.org/vocab/unit/C-PER-MOL)
 
 ## Electric field
 
+Quantity kind: [`quantitykind:ElectricFieldStrength`](http://qudt.org/vocab/quantitykind/ElectricFieldStrength)
+
 - V/m — [`unit:V-PER-M`](http://qudt.org/vocab/unit/V-PER-M)
 
 ## Electrical Capacity
+
+Quantity kind: [`quantitykind:ElectricCharge`](http://qudt.org/vocab/quantitykind/ElectricCharge)
 
 (available from LabIMotion 2.0.0)
 
@@ -222,6 +264,8 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 - C — [`unit:C`](http://qudt.org/vocab/unit/C)
 
 ## Electrical Potential
+
+Quantity kind: [`quantitykind:ElectricPotentialDifference`](http://qudt.org/vocab/quantitykind/ElectricPotentialDifference)
 
 > QUDT note: the reference electrode (RE, CE) is context, not part of the unit, so these map to plain V and mV.
 
@@ -233,6 +277,8 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 - V vs. CE — [`unit:V`](http://qudt.org/vocab/unit/V)
 
 ## Energy
+
+Quantity kind: [`quantitykind:Energy`](http://qudt.org/vocab/quantitykind/Energy)
 
 - eV — [`unit:EV`](http://qudt.org/vocab/unit/EV)
 - keV — [`unit:KiloEV`](http://qudt.org/vocab/unit/KiloEV)
@@ -253,6 +299,8 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Flow rate
 
+Quantity kind: [`quantitykind:VolumeFlowRate`](http://qudt.org/vocab/quantitykind/VolumeFlowRate)
+
 - L/min — [`unit:L-PER-MIN`](http://qudt.org/vocab/unit/L-PER-MIN)
 - mL/min — [`unit:MilliL-PER-MIN`](http://qudt.org/vocab/unit/MilliL-PER-MIN)
 - µL/min — no exact QUDT unit
@@ -260,17 +308,23 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Free Energy/enthalpy
 
+Quantity kind: [`quantitykind:MolarEnergy`](http://qudt.org/vocab/quantitykind/MolarEnergy)
+
 (available from LabIMotion 2.3.0)
 
 - kJ/mol — [`unit:KiloJ-PER-MOL`](http://qudt.org/vocab/unit/KiloJ-PER-MOL)
 
 ## Frequency
 
+Quantity kind: [`quantitykind:Frequency`](http://qudt.org/vocab/quantitykind/Frequency)
+
 - MHz — [`unit:MegaHZ`](http://qudt.org/vocab/unit/MegaHZ)
 - Hz — [`unit:HZ`](http://qudt.org/vocab/unit/HZ)
 - kHz — [`unit:KiloHZ`](http://qudt.org/vocab/unit/KiloHZ)
 
 ## Heating rate
+
+Quantity kind: [`quantitykind:TemperaturePerTime`](http://qudt.org/vocab/quantitykind/TemperaturePerTime)
 
 - K/min — [`unit:K-PER-MIN`](http://qudt.org/vocab/unit/K-PER-MIN)
 - °C/min (planned for next release) — [`unit:DEG_C-PER-MIN`](http://qudt.org/vocab/unit/DEG_C-PER-MIN)
@@ -281,15 +335,21 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Length
 
+Quantity kind: [`quantitykind:Length`](http://qudt.org/vocab/quantitykind/Length)
+
 - mm — [`unit:MilliM`](http://qudt.org/vocab/unit/MilliM)
 - cm — [`unit:CentiM`](http://qudt.org/vocab/unit/CentiM)
 - m — [`unit:M`](http://qudt.org/vocab/unit/M)
 
 ## Magnetic flux density/inductivity
 
+Quantity kind: [`quantitykind:MagneticFluxDensity`](http://qudt.org/vocab/quantitykind/MagneticFluxDensity)
+
 - T — [`unit:T`](http://qudt.org/vocab/unit/T)
 
 ## Mass
+
+Quantity kind: [`quantitykind:Mass`](http://qudt.org/vocab/quantitykind/Mass)
 
 - g — [`unit:GM`](http://qudt.org/vocab/unit/GM)
 - mg — [`unit:MilliGM`](http://qudt.org/vocab/unit/MilliGM)
@@ -297,11 +357,15 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Mass fraction
 
+Quantity kind: [`quantitykind:MassFraction`](http://qudt.org/vocab/quantitykind/MassFraction)
+
 (planned for next release)
 
 - wt.% — [`unit:PERCENT`](http://qudt.org/vocab/unit/PERCENT)
 
 ## Mass loading
+
+Quantity kind: [`quantitykind:MassPerArea`](http://qudt.org/vocab/quantitykind/MassPerArea)
 
 (planned for next release)
 
@@ -310,6 +374,8 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Mass of molecule
 
+Quantity kind: [`quantitykind:MolecularMass`](http://qudt.org/vocab/quantitykind/MolecularMass)
+
 > QUDT note: D here means dalton (symbol Da, `unit:DA`), not debye.
 
 - D — [`unit:DA`](http://qudt.org/vocab/unit/DA)
@@ -317,11 +383,15 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Molar Conductivity
 
+Quantity kind: [`quantitykind:MolarConductivity`](http://qudt.org/vocab/quantitykind/MolarConductivity)
+
 (planned for next release)
 
 - S cm2/mol — no exact QUDT unit
 
 ## Molar Entropy
+
+Quantity kind: [`quantitykind:MolarEntropy`](http://qudt.org/vocab/quantitykind/MolarEntropy)
 
 (available from LabIMotion 2.3.0)
 
@@ -329,13 +399,19 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Molecular weight
 
+Quantity kind: [`quantitykind:MolarMass`](http://qudt.org/vocab/quantitykind/MolarMass)
+
 - g/mol — [`unit:GM-PER-MOL`](http://qudt.org/vocab/unit/GM-PER-MOL)
 
 ## Percentage
 
+Quantity kind: [`quantitykind:DimensionlessRatio`](http://qudt.org/vocab/quantitykind/DimensionlessRatio)
+
 - % — [`unit:PERCENT`](http://qudt.org/vocab/unit/PERCENT)
 
 ## Pressure
+
+Quantity kind: [`quantitykind:Pressure`](http://qudt.org/vocab/quantitykind/Pressure)
 
 - atm — [`unit:ATM`](http://qudt.org/vocab/unit/ATM)
 - Pa — [`unit:PA`](http://qudt.org/vocab/unit/PA)
@@ -355,11 +431,15 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Power
 
+Quantity kind: [`quantitykind:Power`](http://qudt.org/vocab/quantitykind/Power)
+
 (available from LabIMotion 2.1.0)
 
 - W — [`unit:W`](http://qudt.org/vocab/unit/W)
 
 ## Rate constant
+
+Quantity kind: [`quantitykind:SecondOrderReactionRateConstant`](http://qudt.org/vocab/quantitykind/SecondOrderReactionRateConstant)
 
 > QUDT note: M here means mol/L, so 1/(M*s) is L/(mol*s).
 
@@ -373,6 +453,8 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 - mol/Ls — no exact QUDT unit
 
 ## Scan rate
+
+Quantity kind: [`quantitykind:RateOfRiseOfVoltage`](http://qudt.org/vocab/quantitykind/RateOfRiseOfVoltage)
 
 (available from LabIMotion 2.0.0)
 
@@ -390,6 +472,8 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Specific Electrical Capacity
 
+Quantity kind: [`quantitykind:SpecificElectricCharge`](http://qudt.org/vocab/quantitykind/SpecificElectricCharge)
+
 (available from LabIMotion 2.0.0)
 
 - mAh/g — [`unit:MilliA-HR-PER-GM`](http://qudt.org/vocab/unit/MilliA-HR-PER-GM)
@@ -397,15 +481,21 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Specific Surface Area 
 
+Quantity kind: [`quantitykind:SpecificSurfaceArea`](http://qudt.org/vocab/quantitykind/SpecificSurfaceArea)
+
 (available from LabIMotion 2.0.0)
 
 - m2/g — [`unit:M2-PER-GM`](http://qudt.org/vocab/unit/M2-PER-GM)
 
 ## Specific Volume
 
+Quantity kind: [`quantitykind:SpecificVolume`](http://qudt.org/vocab/quantitykind/SpecificVolume)
+
 - cm<sup>3</sup>/g — [`unit:CentiM3-PER-GM`](http://qudt.org/vocab/unit/CentiM3-PER-GM)
 
 ## Speed
+
+Quantity kind: [`quantitykind:Speed`](http://qudt.org/vocab/quantitykind/Speed)
 
 - cm/s — [`unit:CentiM-PER-SEC`](http://qudt.org/vocab/unit/CentiM-PER-SEC)
 - mm/s — [`unit:MilliM-PER-SEC`](http://qudt.org/vocab/unit/MilliM-PER-SEC)
@@ -416,11 +506,15 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Subatomic length
 
+Quantity kind: [`quantitykind:Length`](http://qudt.org/vocab/quantitykind/Length)
+
 - µm — [`unit:MicroM`](http://qudt.org/vocab/unit/MicroM)
 - nm — [`unit:NanoM`](http://qudt.org/vocab/unit/NanoM)
 - pm — [`unit:PicoM`](http://qudt.org/vocab/unit/PicoM)
 
 ## Surface
+
+Quantity kind: [`quantitykind:Area`](http://qudt.org/vocab/quantitykind/Area)
 
 > QUDT note: A<sup>2</sup> here means Å<sup>2</sup> (square ångström). QUDT has no square ångström unit.
 
@@ -431,11 +525,15 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Temperature
 
+Quantity kind: [`quantitykind:Temperature`](http://qudt.org/vocab/quantitykind/Temperature)
+
 - °C — [`unit:DEG_C`](http://qudt.org/vocab/unit/DEG_C)
 - °F — [`unit:DEG_F`](http://qudt.org/vocab/unit/DEG_F)
 - K — [`unit:K`](http://qudt.org/vocab/unit/K)
 
 ## Tensile force
+
+Quantity kind: [`quantitykind:Force`](http://qudt.org/vocab/quantitykind/Force)
 
 (planned for next release)
 
@@ -444,6 +542,8 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 - mN — [`unit:MilliN`](http://qudt.org/vocab/unit/MilliN)
 
 ## Tensile stress
+
+Quantity kind: [`quantitykind:Stress`](http://qudt.org/vocab/quantitykind/Stress)
 
 (planned for next release)
 
@@ -459,19 +559,27 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## (Dynamic) Viscosity
 
+Quantity kind: [`quantitykind:DynamicViscosity`](http://qudt.org/vocab/quantitykind/DynamicViscosity)
+
 - Pas — [`unit:PA-SEC`](http://qudt.org/vocab/unit/PA-SEC)
 - mPas — [`unit:MilliPA-SEC`](http://qudt.org/vocab/unit/MilliPA-SEC)
 
 ## (Kinematic) Viscosity
 
+Quantity kind: [`quantitykind:KinematicViscosity`](http://qudt.org/vocab/quantitykind/KinematicViscosity)
+
 - m<sup>2</sup>/s — [`unit:M2-PER-SEC`](http://qudt.org/vocab/unit/M2-PER-SEC)
 
 ## Voltage
+
+Quantity kind: [`quantitykind:Voltage`](http://qudt.org/vocab/quantitykind/Voltage)
 
 - mV — [`unit:MilliV`](http://qudt.org/vocab/unit/MilliV)
 - V — [`unit:V`](http://qudt.org/vocab/unit/V)
 
 ## Volume fraction
+
+Quantity kind: [`quantitykind:VolumeFraction`](http://qudt.org/vocab/quantitykind/VolumeFraction)
 
 (planned for next release)
 
@@ -479,12 +587,16 @@ Each unit below links to its [QUDT](https://qudt.org) IRI (QUDT 3.5.2) where QUD
 
 ## Volumes (Litre-based)
 
+Quantity kind: [`quantitykind:Volume`](http://qudt.org/vocab/quantitykind/Volume)
+
 - l — [`unit:L`](http://qudt.org/vocab/unit/L)
 - ml — [`unit:MilliL`](http://qudt.org/vocab/unit/MilliL)
 - µl — [`unit:MicroL`](http://qudt.org/vocab/unit/MicroL)
 - nl — [`unit:NanoL`](http://qudt.org/vocab/unit/NanoL)
 
 ## Volumes (Metric-based)
+
+Quantity kind: [`quantitykind:Volume`](http://qudt.org/vocab/quantitykind/Volume)
 
 (available from LabIMotion 2.1.0)
 
